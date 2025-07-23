@@ -1,0 +1,83 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #0c0a0e;
+    color: #e0e0e0;
+}
+
+.navbar {
+    background-color: #1a151f;
+}
+
+.navbar-toggler {
+    background-color: #3f354a;
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+    color: #c9a0dc;
+}
+
+.section-title {
+    font-family: 'Pacifico', cursive;
+    color: #c9a0dc;
+}
+
+.text-colored {
+    color: #e2d0ff;
+}
+
+.nav .nav-link {
+    color: #e0e0e0;
+    transition: color 0.2s, background 0.2s;
+}
+
+.nav .nav-link.active,
+.nav .nav-link:hover {
+    background-color: #3f354a;
+    color: #e0e0e0;
+}
+
+.nav-cardapio .nav-link {
+    transition: color 0.2s, background 0.2s;
+    color: #927bb6;
+}
+
+.nav-cardapio .nav-link.active,
+.nav-cardapio .nav-link:hover {
+    background-color: #554a6b;
+    color: #e0e0e0;
+}
+
+.bg-dark-theme {
+    background-color: #141018;
+}
+
+.bg-button {
+    background-color: #927bb6;
+}
+
+.bg-button:hover {
+    background-color: #a792c9;
+}
+
+.bg-dark-footer {
+    background-color: #09070b;
+}
+
+.form-control {
+    background-color: #211c26;
+    border-color: #3f354a;
+    color: #e0e0e0;
+}
+
+.form-control::placeholder {
+    color: #927bb6;
+}
+
+.form-control:focus {
+    background-color: #2a2430;
+    border-color: #c9a0dc;
+    box-shadow: 0 0 0 0.25rem rgba(146, 123, 182, 0.25);
+    color: #e0e0e0;
+}
